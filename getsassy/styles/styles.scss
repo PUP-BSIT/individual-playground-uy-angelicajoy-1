@@ -1,0 +1,9 @@
+@import "./_variables";
+@import "./_header";
+
+.contact {
+    // @include flexCenter(row, blue);
+    @extend header;
+    background: lightcoral;
+    width: 100% - 20%;
+}

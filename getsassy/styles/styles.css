@@ -1,0 +1,27 @@
+/* @mixin flexCenter($direction, $background) {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: $direction;
+    background: $background;
+} */
+header, .contact {
+  height: 100vh;
+  color: #37a03d;
+  background: lightblue;
+}
+
+header button, .contact button {
+  background: #38a5a8;
+}
+
+header button:hover, .contact button:hover {
+  background: #2b7f82;
+}
+
+.contact {
+  background: lightcoral;
+  width: 80%;
+}
+/*# sourceMappingURL=styles.css.map */
