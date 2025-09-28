@@ -1,0 +1,13 @@
+header {
+  height: 100vh;
+  color: rgb(55, 160, 61);
+  background: lightcoral;
+}
+header button {
+  background: rgb(56, 165, 168);
+}
+header button:hover {
+  background: rgb(43.25, 127.4330357143, 129.75);
+}
+
+/*# sourceMappingURL=styles.css.map */

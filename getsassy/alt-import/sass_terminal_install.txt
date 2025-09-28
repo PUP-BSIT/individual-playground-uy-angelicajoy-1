@@ -1,0 +1,4 @@
+npm i -g sass
+watch sass ternimal: sass --watch scss:dist/css
+
+sass --watch scss:css

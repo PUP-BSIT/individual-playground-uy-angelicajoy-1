@@ -1,0 +1,13 @@
+@use "./abstracts" as *;
+
+header {
+    height: 100vh;
+    color: $textColor;
+    background: lightcoral;
+    button {
+        background: $primaryBtn;
+        &:hover {
+            background: darken($primaryBtn, 10%);
+        }
+    }
+}
