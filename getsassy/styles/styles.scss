@@ -1,9 +1,7 @@
-@import "./_variables";
-@import "./_header";
+@use "../abstracts";
 
 .contact {
-    // @include flexCenter(row, blue);
-    @extend header;
+    color: abstracts.$textColor;
     background: lightcoral;
-    width: 100% - 20%;
+    width: 100%;
 }

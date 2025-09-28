@@ -1,0 +1,13 @@
+@use "../abstracts/variables";
+
+header {
+    height: 100vh;
+    color: variables.$textColor;
+    background: lightblue;
+    button {
+        background: variables.$primaryBtn;
+        &:hover {
+            background: darken(variables.$primaryBtn, 10%);
+        }
+    }
+}

@@ -6,22 +6,22 @@
     flex-direction: $direction;
     background: $background;
 } */
-header, .contact {
+header {
   height: 100vh;
   color: #37a03d;
   background: lightblue;
 }
 
-header button, .contact button {
+header button {
   background: #38a5a8;
 }
 
-header button:hover, .contact button:hover {
+header button:hover {
   background: #2b7f82;
 }
 
 .contact {
   background: lightcoral;
-  width: 80%;
+  width: 100%;
 }
 /*# sourceMappingURL=styles.css.map */
